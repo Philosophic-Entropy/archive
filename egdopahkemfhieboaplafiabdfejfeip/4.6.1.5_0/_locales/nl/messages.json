@@ -1,0 +1,266 @@
+{
+   "activatePro": {
+      "message": "PRO-VERSIE ACTIVEREN"
+   },
+   "activatingSingle": {
+      "message": "Weergave per pagina activeren…"
+   },
+   "active": {
+      "message": "ACTIEF"
+   },
+   "autoPageNote": {
+      "message": "PDF-pagina’s met dezelfde verhoudingen als de afbeeldingen."
+   },
+   "autoPageSize": {
+      "message": "Automatisch paginaformaat (geen A4)"
+   },
+   "borrowNeeded": {
+      "message": "Dit boek moet je lenen. Klik op \"Borrow\" op Archive.org en probeer de snelle scan opnieuw."
+   },
+   "buyCode": {
+      "message": "ONTGRENDELCODE KOPEN"
+   },
+   "chooseMode": {
+      "message": "Kies scanmodus"
+   },
+   "clear": {
+      "message": "Wissen"
+   },
+   "clearConfirm": {
+      "message": "Weet je zeker dat je alle $1 gescande pagina’s wilt wissen?"
+   },
+   "clearNone": {
+      "message": "Geen afbeeldingen om te wissen."
+   },
+   "cleared": {
+      "message": "Alle pagina’s gewist"
+   },
+   "enterCode": {
+      "message": "Voer je ontgrendelcode in"
+   },
+   "epubCreating": {
+      "message": "EPUB maken… $1%"
+   },
+   "epubError": {
+      "message": "EPUB maken mislukt: $1"
+   },
+   "epubLibMissing": {
+      "message": "EPUB-bibliotheek niet beschikbaar."
+   },
+   "epubNoValid": {
+      "message": "Geen geldige afbeeldingen voor EPUB."
+   },
+   "epubNone": {
+      "message": "Geen afbeeldingen om op te slaan. Scan eerst."
+   },
+   "epubPreparing": {
+      "message": "EPUB voorbereiden: $1/$2"
+   },
+   "epubReady": {
+      "message": "EPUB klaar ($1 pagina’s)"
+   },
+   "extDescription": {
+      "message": "Download Archive.org-boeken als PDF of EPUB met snelle of handmatige scan."
+   },
+   "extName": {
+      "message": "Archive.org Boeken naar PDF Downloader"
+   },
+   "fast": {
+      "message": "Snel"
+   },
+   "fastCompleted": {
+      "message": "Voltooid: $1/$2 pagina’s"
+   },
+   "fastDownloaded": {
+      "message": "$1/$2 pagina’s gedownload"
+   },
+   "fastDownloading": {
+      "message": "$1/$2 pagina’s downloaden…"
+   },
+   "fastError": {
+      "message": "Fout bij snelle scan: $1"
+   },
+   "fastFailed": {
+      "message": "$1 mislukt"
+   },
+   "fastMode": {
+      "message": "Snelle modus"
+   },
+   "fastNoDownloaded": {
+      "message": "Geen afbeeldingen gedownload: $1. Probeer handmatig scannen."
+   },
+   "fastNote": {
+      "message": "Download afbeeldingen zonder te bladeren. Houd het venster open tot de scan klaar is. Alleen toegankelijke beelden."
+   },
+   "fastOpenBook": {
+      "message": "Open een Archive.org-boekpagina voordat je snel scant."
+   },
+   "fastReading": {
+      "message": "BookReader-paginalijst lezen…"
+   },
+   "fastReady": {
+      "message": "Klaar voor snelle scan"
+   },
+   "fastScan": {
+      "message": "Pagina’s snel scannen"
+   },
+   "fastStopped": {
+      "message": "Gestopt. $1/$2 pagina’s verwerkt"
+   },
+   "fastUnavailable": {
+      "message": "$1 niet beschikbaar"
+   },
+   "fillPage": {
+      "message": "Hele pagina vullen"
+   },
+   "highQuality": {
+      "message": "Hoge kwaliteit (langzamer)"
+   },
+   "highQualityNote": {
+      "message": "Weergave per pagina voor betere kwaliteit"
+   },
+   "landscape": {
+      "message": "Liggend"
+   },
+   "languageAuto": {
+      "message": "Automatisch (browsertaal)"
+   },
+   "languageLabel": {
+      "message": "Taal"
+   },
+   "licenseInvalid": {
+      "message": "Ongeldige licentiecode. Probeer opnieuw."
+   },
+   "licenseOk": {
+      "message": "Licentie geactiveerd! Nieuwe PDF’s hebben geen watermerk."
+   },
+   "manualBusy": {
+      "message": "Stop snelle scan voordat je handmatig scant."
+   },
+   "manualMode": {
+      "message": "Handmatige modus"
+   },
+   "manualNote": {
+      "message": "Open voor optimale kwaliteit de browser op volledig scherm en klik op"
+   },
+   "manualScanStatus": {
+      "message": "Scannen…"
+   },
+   "manualScanning": {
+      "message": "Pagina $1 scannen…"
+   },
+   "modeHint": {
+      "message": "Kies een modus en start daarna met de knop hieronder."
+   },
+   "noBookReaderResponse": {
+      "message": "Geen reactie van BookReader"
+   },
+   "noImagesPdf": {
+      "message": "Geen afbeeldingen om op te slaan. Scan eerst."
+   },
+   "noPages": {
+      "message": "Geen pagina’s gevonden"
+   },
+   "notAccessible": {
+      "message": "niet toegankelijk"
+   },
+   "orientation": {
+      "message": "PDF-oriëntatie (A4):"
+   },
+   "pageTitle": {
+      "message": "Archive.org Boeken naar PDF"
+   },
+   "pdfCreating": {
+      "message": "PDF maken…"
+   },
+   "pdfDownloading": {
+      "message": "PDF klaar — downloaden start…"
+   },
+   "pdfEmpty": {
+      "message": "Gegenereerde PDF is leeg."
+   },
+   "pdfError": {
+      "message": "PDF maken mislukt: $1"
+   },
+   "pdfFinalizing": {
+      "message": "PDF afronden… Grote boeken kunnen enkele minuten duren."
+   },
+   "pdfLibFailed": {
+      "message": "PDF-bibliotheek laden mislukt"
+   },
+   "pdfLibMissing": {
+      "message": "PDF-bibliotheek niet geladen. Probeer opnieuw."
+   },
+   "pdfNoValid": {
+      "message": "Geen geldige afbeeldingen verwerkt."
+   },
+   "pdfProcessing": {
+      "message": "Pagina $1/$2 verwerken"
+   },
+   "pdfReadyPages": {
+      "message": "Pagina’s klaar: $1. PDF voorbereiden…"
+   },
+   "popupTitle": {
+      "message": "Archive.org Boeken downloaden"
+   },
+   "portrait": {
+      "message": "Staand"
+   },
+   "recoveredPages": {
+      "message": "$1 opgeslagen pagina’s hersteld"
+   },
+   "refreshNote": {
+      "message": "Aanbevolen voor betrouwbaar scannen. Uitschakelen om zonder herladen te scannen."
+   },
+   "refreshPage": {
+      "message": "Pagina herladen bij start scan"
+   },
+   "removeDemo": {
+      "message": "DEMO-WATERMERK VERWIJDEREN"
+   },
+   "requestTimeout": {
+      "message": "Verzoek verlopen"
+   },
+   "saveEpub": {
+      "message": "Opslaan als EPUB"
+   },
+   "savePdf": {
+      "message": "Opslaan als PDF"
+   },
+   "scaleFit": {
+      "message": "Passend maken"
+   },
+   "scaleMode": {
+      "message": "Schaalmodus"
+   },
+   "scanMode": {
+      "message": "Scanmodus"
+   },
+   "scanPages": {
+      "message": "Pagina’s scannen"
+   },
+   "scanWord": {
+      "message": "Scannen"
+   },
+   "singleActivated": {
+      "message": "Weergave per pagina geactiveerd"
+   },
+   "slow": {
+      "message": "Langzaam"
+   },
+   "speedLabel": {
+      "message": "Scansnelheid (pauze tussen pagina’s)"
+   },
+   "stopFast": {
+      "message": "Snelle scan stoppen"
+   },
+   "stopScan": {
+      "message": "Scan stoppen"
+   },
+   "subtitle": {
+      "message": "Snel of handmatig scannen • PDF en EPUB"
+   },
+   "unlockInfo": {
+      "message": "Ontgrendel de volledige versie om het demo-watermerk uit alle PDF-pagina’s te verwijderen:"
+   }
+}

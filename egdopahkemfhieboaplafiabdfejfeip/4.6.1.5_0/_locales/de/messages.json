@@ -1,0 +1,266 @@
+{
+   "activatePro": {
+      "message": "PRO-VERSION AKTIVIEREN"
+   },
+   "activatingSingle": {
+      "message": "Einzelseitenansicht wird aktiviert…"
+   },
+   "active": {
+      "message": "AKTIV"
+   },
+   "autoPageNote": {
+      "message": "PDF-Seiten mit den Proportionen der erfassten Bilder erstellen."
+   },
+   "autoPageSize": {
+      "message": "Automatische Seitengröße (kein A4-Zwang)"
+   },
+   "borrowNeeded": {
+      "message": "Dieses Buch muss ausgeliehen werden. Auf Archive.org \"Borrow\" klicken und Schnellscan erneut starten."
+   },
+   "buyCode": {
+      "message": "FREISCHALTCODE KAUFEN"
+   },
+   "chooseMode": {
+      "message": "Scanmodus wählen"
+   },
+   "clear": {
+      "message": "Löschen"
+   },
+   "clearConfirm": {
+      "message": "Alle $1 erfassten Seiten wirklich löschen?"
+   },
+   "clearNone": {
+      "message": "Keine Bilder zum Löschen."
+   },
+   "cleared": {
+      "message": "Alle Seiten gelöscht"
+   },
+   "enterCode": {
+      "message": "Freischaltcode eingeben"
+   },
+   "epubCreating": {
+      "message": "EPUB wird erstellt… $1 %"
+   },
+   "epubError": {
+      "message": "EPUB-Erstellung fehlgeschlagen: $1"
+   },
+   "epubLibMissing": {
+      "message": "EPUB-Bibliothek nicht verfügbar."
+   },
+   "epubNoValid": {
+      "message": "Keine gültigen Bilder für EPUB verfügbar."
+   },
+   "epubNone": {
+      "message": "Keine Bilder zum Speichern. Erst scannen."
+   },
+   "epubPreparing": {
+      "message": "EPUB wird vorbereitet: $1/$2"
+   },
+   "epubReady": {
+      "message": "EPUB fertig ($1 Seiten)"
+   },
+   "extDescription": {
+      "message": "Archive.org-Bücher als PDF oder EPUB herunterladen – Schnellscan und manueller Scan."
+   },
+   "extName": {
+      "message": "Archive.org Bücher als PDF - Downloader"
+   },
+   "fast": {
+      "message": "Schnell"
+   },
+   "fastCompleted": {
+      "message": "Abgeschlossen: $1/$2 Seiten"
+   },
+   "fastDownloaded": {
+      "message": "$1/$2 Seiten heruntergeladen"
+   },
+   "fastDownloading": {
+      "message": "$1/$2 Seiten werden heruntergeladen…"
+   },
+   "fastError": {
+      "message": "Schnellscan-Fehler: $1"
+   },
+   "fastFailed": {
+      "message": "$1 fehlgeschlagen"
+   },
+   "fastMode": {
+      "message": "Schnellmodus"
+   },
+   "fastNoDownloaded": {
+      "message": "Keine Bilder heruntergeladen: $1. Manuellen Scan versuchen."
+   },
+   "fastNote": {
+      "message": "Bilder direkt laden, ohne umzublättern. Popup bis zum Ende geöffnet lassen. Nur zugängliche Bilder."
+   },
+   "fastOpenBook": {
+      "message": "Vor dem Schnellscan eine Archive.org-Buchseite öffnen."
+   },
+   "fastReading": {
+      "message": "BookReader-Seitenliste wird gelesen…"
+   },
+   "fastReady": {
+      "message": "Bereit für Schnellscan"
+   },
+   "fastScan": {
+      "message": "Seiten schnell scannen"
+   },
+   "fastStopped": {
+      "message": "Gestoppt. $1/$2 Seiten verarbeitet"
+   },
+   "fastUnavailable": {
+      "message": "$1 nicht verfügbar"
+   },
+   "fillPage": {
+      "message": "Ganze Seite füllen"
+   },
+   "highQuality": {
+      "message": "Hohe Qualität (langsamer)"
+   },
+   "highQualityNote": {
+      "message": "Einzelseitenansicht für bessere Qualität"
+   },
+   "landscape": {
+      "message": "Querformat"
+   },
+   "languageAuto": {
+      "message": "Automatisch (Browsersprache)"
+   },
+   "languageLabel": {
+      "message": "Sprache"
+   },
+   "licenseInvalid": {
+      "message": "Ungültiger Lizenzcode. Bitte erneut versuchen."
+   },
+   "licenseOk": {
+      "message": "Lizenz aktiviert! Künftige PDFs enthalten kein Wasserzeichen."
+   },
+   "manualBusy": {
+      "message": "Schnellscan vor dem manuellen Scan stoppen."
+   },
+   "manualMode": {
+      "message": "Manueller Modus"
+   },
+   "manualNote": {
+      "message": "Für beste Qualität den Browser im Vollbild öffnen und dann klicken auf"
+   },
+   "manualScanStatus": {
+      "message": "Scanne…"
+   },
+   "manualScanning": {
+      "message": "Seite $1 wird gescannt…"
+   },
+   "modeHint": {
+      "message": "Modus wählen und unten auf Scan starten klicken."
+   },
+   "noBookReaderResponse": {
+      "message": "Keine Antwort vom BookReader"
+   },
+   "noImagesPdf": {
+      "message": "Keine Bilder zum Speichern. Zuerst scannen."
+   },
+   "noPages": {
+      "message": "Keine Seiten gefunden"
+   },
+   "notAccessible": {
+      "message": "nicht zugänglich"
+   },
+   "orientation": {
+      "message": "PDF-Ausrichtung (A4):"
+   },
+   "pageTitle": {
+      "message": "Archive.org Bücher als PDF"
+   },
+   "pdfCreating": {
+      "message": "PDF wird erstellt…"
+   },
+   "pdfDownloading": {
+      "message": "PDF fertig — Download startet…"
+   },
+   "pdfEmpty": {
+      "message": "Erstelltes PDF ist leer."
+   },
+   "pdfError": {
+      "message": "PDF-Erstellung fehlgeschlagen: $1"
+   },
+   "pdfFinalizing": {
+      "message": "PDF wird fertiggestellt… Große Bücher können mehrere Minuten dauern."
+   },
+   "pdfLibFailed": {
+      "message": "PDF-Bibliothek konnte nicht geladen werden"
+   },
+   "pdfLibMissing": {
+      "message": "PDF-Bibliothek nicht geladen. Bitte erneut versuchen."
+   },
+   "pdfNoValid": {
+      "message": "Keine gültigen Bilder verarbeitet."
+   },
+   "pdfProcessing": {
+      "message": "Seite $1/$2 wird verarbeitet"
+   },
+   "pdfReadyPages": {
+      "message": "Seiten bereit: $1. PDF wird vorbereitet…"
+   },
+   "popupTitle": {
+      "message": "Archive.org Buch-Downloader"
+   },
+   "portrait": {
+      "message": "Hochformat"
+   },
+   "recoveredPages": {
+      "message": "$1 gespeicherte Seiten wiederhergestellt"
+   },
+   "refreshNote": {
+      "message": "Für zuverlässige Erfassung empfohlen. Deaktivieren, um ohne Neuladen zu scannen."
+   },
+   "refreshPage": {
+      "message": "Seite beim Scanstart neu laden"
+   },
+   "removeDemo": {
+      "message": "DEMO-WASSERZEICHEN ENTFERNEN"
+   },
+   "requestTimeout": {
+      "message": "Zeitüberschreitung der Anfrage"
+   },
+   "saveEpub": {
+      "message": "Als EPUB speichern"
+   },
+   "savePdf": {
+      "message": "Als PDF speichern"
+   },
+   "scaleFit": {
+      "message": "An Seite anpassen"
+   },
+   "scaleMode": {
+      "message": "Skalierungsmodus"
+   },
+   "scanMode": {
+      "message": "Scanmodus"
+   },
+   "scanPages": {
+      "message": "Seiten scannen"
+   },
+   "scanWord": {
+      "message": "Scannen"
+   },
+   "singleActivated": {
+      "message": "Einzelseitenansicht aktiviert"
+   },
+   "slow": {
+      "message": "Langsam"
+   },
+   "speedLabel": {
+      "message": "Scangeschwindigkeit (Pause zwischen Seiten)"
+   },
+   "stopFast": {
+      "message": "Schnellscan stoppen"
+   },
+   "stopScan": {
+      "message": "Scan stoppen"
+   },
+   "subtitle": {
+      "message": "Schnelle oder manuelle Erfassung • PDF & EPUB"
+   },
+   "unlockInfo": {
+      "message": "Vollversion aktivieren, um das Demo-Wasserzeichen aus allen PDF-Seiten zu entfernen:"
+   }
+}

@@ -1,0 +1,266 @@
+{
+   "activatePro": {
+      "message": "ACTIVATE PRO VERSION"
+   },
+   "activatingSingle": {
+      "message": "Activating single page mode…"
+   },
+   "active": {
+      "message": "ACTIVE"
+   },
+   "autoPageNote": {
+      "message": "Creates PDF pages with the same proportions as each scanned image."
+   },
+   "autoPageSize": {
+      "message": "Auto page size (no forcing A4)"
+   },
+   "borrowNeeded": {
+      "message": "This book requires borrowing. Click \"Borrow\" on Archive.org to start your reading session, then retry Fast Scan."
+   },
+   "buyCode": {
+      "message": "PURCHASE YOUR UNLOCK CODE"
+   },
+   "chooseMode": {
+      "message": "Choose scan mode"
+   },
+   "clear": {
+      "message": "Clear"
+   },
+   "clearConfirm": {
+      "message": "Are you sure you want to clear all $1 scanned pages?"
+   },
+   "clearNone": {
+      "message": "No images to clear."
+   },
+   "cleared": {
+      "message": "All pages cleared"
+   },
+   "enterCode": {
+      "message": "Enter your unlock code"
+   },
+   "epubCreating": {
+      "message": "Creating EPUB… $1%"
+   },
+   "epubError": {
+      "message": "Failed to create EPUB: $1"
+   },
+   "epubLibMissing": {
+      "message": "EPUB library is unavailable."
+   },
+   "epubNoValid": {
+      "message": "No valid images could be added to EPUB."
+   },
+   "epubNone": {
+      "message": "No images to save. Scan pages first."
+   },
+   "epubPreparing": {
+      "message": "Preparing EPUB: $1/$2"
+   },
+   "epubReady": {
+      "message": "EPUB ready ($1 pages)"
+   },
+   "extDescription": {
+      "message": "Download Archive.org books as PDF or EPUB with Fast Scan and Manual Scan."
+   },
+   "extName": {
+      "message": "Archive.org Book to PDF Downloader"
+   },
+   "fast": {
+      "message": "Fast"
+   },
+   "fastCompleted": {
+      "message": "Completed: $1/$2 pages"
+   },
+   "fastDownloaded": {
+      "message": "Downloaded $1/$2 pages"
+   },
+   "fastDownloading": {
+      "message": "Downloading $1/$2 pages…"
+   },
+   "fastError": {
+      "message": "Fast Scan error: $1"
+   },
+   "fastFailed": {
+      "message": "$1 failed"
+   },
+   "fastMode": {
+      "message": "Fast mode"
+   },
+   "fastNoDownloaded": {
+      "message": "No images downloaded: $1. Try Manual Scan."
+   },
+   "fastNote": {
+      "message": "Download page images directly, without turning pages. Keep this popup open until the scan finishes. Works with images you can access on Archive.org."
+   },
+   "fastOpenBook": {
+      "message": "Open an Archive.org book details page before Fast Scan."
+   },
+   "fastReading": {
+      "message": "Reading BookReader page list…"
+   },
+   "fastReady": {
+      "message": "Ready for fast scan"
+   },
+   "fastScan": {
+      "message": "Fast Scan Pages"
+   },
+   "fastStopped": {
+      "message": "Stopped. $1/$2 pages processed"
+   },
+   "fastUnavailable": {
+      "message": "$1 unavailable"
+   },
+   "fillPage": {
+      "message": "Fill entire page"
+   },
+   "highQuality": {
+      "message": "High quality (but slower)"
+   },
+   "highQualityNote": {
+      "message": "Uses single page view for better quality"
+   },
+   "landscape": {
+      "message": "Landscape"
+   },
+   "languageAuto": {
+      "message": "Automatic (browser language)"
+   },
+   "languageLabel": {
+      "message": "Language"
+   },
+   "licenseInvalid": {
+      "message": "Invalid license key. Please try again."
+   },
+   "licenseOk": {
+      "message": "License activated! Watermark will be removed from future PDFs."
+   },
+   "manualBusy": {
+      "message": "Stop Fast Scan before starting Manual Scan."
+   },
+   "manualMode": {
+      "message": "Manual mode"
+   },
+   "manualNote": {
+      "message": "For best quality, open the browser window in full screen, then press"
+   },
+   "manualScanStatus": {
+      "message": "Scanning…"
+   },
+   "manualScanning": {
+      "message": "Scanning page $1…"
+   },
+   "modeHint": {
+      "message": "Select a mode, then use the Scan Pages button below to start."
+   },
+   "noBookReaderResponse": {
+      "message": "No response from BookReader"
+   },
+   "noImagesPdf": {
+      "message": "No images to save. Click SCAN first."
+   },
+   "noPages": {
+      "message": "No pages found"
+   },
+   "notAccessible": {
+      "message": "not accessible"
+   },
+   "orientation": {
+      "message": "PDF Orientation (A4 forcing):"
+   },
+   "pageTitle": {
+      "message": "Archive.org Book to PDF Downloader"
+   },
+   "pdfCreating": {
+      "message": "Creating PDF..."
+   },
+   "pdfDownloading": {
+      "message": "PDF ready — starting download…"
+   },
+   "pdfEmpty": {
+      "message": "Generated PDF is empty."
+   },
+   "pdfError": {
+      "message": "Failed to create PDF: $1"
+   },
+   "pdfFinalizing": {
+      "message": "Finalizing PDF file… Large books may take a few minutes."
+   },
+   "pdfLibFailed": {
+      "message": "PDF library failed to load"
+   },
+   "pdfLibMissing": {
+      "message": "PDF library not loaded. Please try again."
+   },
+   "pdfNoValid": {
+      "message": "No valid images were processed."
+   },
+   "pdfProcessing": {
+      "message": "Processing page $1/$2"
+   },
+   "pdfReadyPages": {
+      "message": "Pages ready: $1. Preparing PDF…"
+   },
+   "popupTitle": {
+      "message": "Archive.org Book Downloader"
+   },
+   "portrait": {
+      "message": "Portrait"
+   },
+   "recoveredPages": {
+      "message": "Recovered $1 saved pages"
+   },
+   "refreshNote": {
+      "message": "Recommended for the most reliable capture. Disable it to scan without reloading the current page."
+   },
+   "refreshPage": {
+      "message": "Refresh page when starting Scan"
+   },
+   "removeDemo": {
+      "message": "REMOVE DEMO WATERMARK"
+   },
+   "requestTimeout": {
+      "message": "Request timed out"
+   },
+   "saveEpub": {
+      "message": "Save as EPUB"
+   },
+   "savePdf": {
+      "message": "Save as PDF"
+   },
+   "scaleFit": {
+      "message": "Scale to Fit"
+   },
+   "scaleMode": {
+      "message": "Scale mode"
+   },
+   "scanMode": {
+      "message": "Scan mode"
+   },
+   "scanPages": {
+      "message": "Scan Pages"
+   },
+   "scanWord": {
+      "message": "Scan"
+   },
+   "singleActivated": {
+      "message": "Single page mode activated"
+   },
+   "slow": {
+      "message": "Slow"
+   },
+   "speedLabel": {
+      "message": "Scan Speed (delay between pages)"
+   },
+   "stopFast": {
+      "message": "Stop Fast Scan"
+   },
+   "stopScan": {
+      "message": "Stop Scan"
+   },
+   "subtitle": {
+      "message": "Fast capture or manual scan • PDF & EPUB"
+   },
+   "unlockInfo": {
+      "message": "Unlock full version to remove the demo watermark from all PDF pages:"
+   }
+}

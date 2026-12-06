@@ -1,0 +1,266 @@
+{
+   "activatePro": {
+      "message": "ACTIVAR VERSIÓN PRO"
+   },
+   "activatingSingle": {
+      "message": "Activando vista de una página…"
+   },
+   "active": {
+      "message": "ACTIVO"
+   },
+   "autoPageNote": {
+      "message": "Crea páginas PDF con las proporciones de cada imagen escaneada."
+   },
+   "autoPageSize": {
+      "message": "Tamaño automático (sin forzar A4)"
+   },
+   "borrowNeeded": {
+      "message": "Este libro requiere préstamo. Pulsa \"Borrow\" en Archive.org y vuelve a intentar el escaneo rápido."
+   },
+   "buyCode": {
+      "message": "COMPRAR CÓDIGO DE DESBLOQUEO"
+   },
+   "chooseMode": {
+      "message": "Elige el modo de escaneo"
+   },
+   "clear": {
+      "message": "Borrar"
+   },
+   "clearConfirm": {
+      "message": "¿Quieres borrar las $1 páginas escaneadas?"
+   },
+   "clearNone": {
+      "message": "No hay imágenes que borrar."
+   },
+   "cleared": {
+      "message": "Todas las páginas borradas"
+   },
+   "enterCode": {
+      "message": "Introduce tu código de desbloqueo"
+   },
+   "epubCreating": {
+      "message": "Creando EPUB… $1%"
+   },
+   "epubError": {
+      "message": "Error al crear EPUB: $1"
+   },
+   "epubLibMissing": {
+      "message": "Biblioteca EPUB no disponible."
+   },
+   "epubNoValid": {
+      "message": "No se pudieron añadir imágenes válidas al EPUB."
+   },
+   "epubNone": {
+      "message": "No hay imágenes que guardar. Escanea primero."
+   },
+   "epubPreparing": {
+      "message": "Preparando EPUB: $1/$2"
+   },
+   "epubReady": {
+      "message": "EPUB listo ($1 páginas)"
+   },
+   "extDescription": {
+      "message": "Descarga libros de Archive.org en PDF o EPUB mediante escaneo rápido o manual."
+   },
+   "extName": {
+      "message": "Archive.org Libros a PDF - Descargar"
+   },
+   "fast": {
+      "message": "Rápido"
+   },
+   "fastCompleted": {
+      "message": "Completado: $1/$2 páginas"
+   },
+   "fastDownloaded": {
+      "message": "Descargadas $1/$2 páginas"
+   },
+   "fastDownloading": {
+      "message": "Descargando $1/$2 páginas…"
+   },
+   "fastError": {
+      "message": "Error de escaneo rápido: $1"
+   },
+   "fastFailed": {
+      "message": "Fallidas: $1"
+   },
+   "fastMode": {
+      "message": "Modo rápido"
+   },
+   "fastNoDownloaded": {
+      "message": "No se descargaron imágenes: $1. Prueba el modo manual."
+   },
+   "fastNote": {
+      "message": "Descarga imágenes sin pasar páginas. Mantén esta ventana abierta hasta el final. Solo imágenes accesibles."
+   },
+   "fastOpenBook": {
+      "message": "Abre la página de un libro Archive.org antes del escaneo rápido."
+   },
+   "fastReading": {
+      "message": "Leyendo lista de páginas BookReader…"
+   },
+   "fastReady": {
+      "message": "Listo para escaneo rápido"
+   },
+   "fastScan": {
+      "message": "Escanear páginas rápido"
+   },
+   "fastStopped": {
+      "message": "Detenido. $1/$2 páginas procesadas"
+   },
+   "fastUnavailable": {
+      "message": "No disponibles: $1"
+   },
+   "fillPage": {
+      "message": "Rellenar toda la página"
+   },
+   "highQuality": {
+      "message": "Alta calidad (más lento)"
+   },
+   "highQualityNote": {
+      "message": "Usa la vista de página única para mejorar la calidad"
+   },
+   "landscape": {
+      "message": "Horizontal"
+   },
+   "languageAuto": {
+      "message": "Automático (idioma del navegador)"
+   },
+   "languageLabel": {
+      "message": "Idioma"
+   },
+   "licenseInvalid": {
+      "message": "Código de licencia no válido. Inténtalo de nuevo."
+   },
+   "licenseOk": {
+      "message": "¡Licencia activada! Los próximos PDF no tendrán marca de agua."
+   },
+   "manualBusy": {
+      "message": "Detén el escaneo rápido antes del manual."
+   },
+   "manualMode": {
+      "message": "Modo manual"
+   },
+   "manualNote": {
+      "message": "Para una mayor calidad, abre el navegador a pantalla completa y pulsa"
+   },
+   "manualScanStatus": {
+      "message": "Escaneando…"
+   },
+   "manualScanning": {
+      "message": "Escaneando página $1…"
+   },
+   "modeHint": {
+      "message": "Selecciona un modo y pulsa el botón de escaneo inferior."
+   },
+   "noBookReaderResponse": {
+      "message": "Sin respuesta de BookReader"
+   },
+   "noImagesPdf": {
+      "message": "No hay imágenes que guardar. Inicia el escaneo primero."
+   },
+   "noPages": {
+      "message": "No se encontraron páginas"
+   },
+   "notAccessible": {
+      "message": "inaccesible"
+   },
+   "orientation": {
+      "message": "Orientación PDF (formato A4):"
+   },
+   "pageTitle": {
+      "message": "Archive.org Libros a PDF"
+   },
+   "pdfCreating": {
+      "message": "Creando PDF…"
+   },
+   "pdfDownloading": {
+      "message": "PDF listo — iniciando descarga…"
+   },
+   "pdfEmpty": {
+      "message": "El PDF generado está vacío."
+   },
+   "pdfError": {
+      "message": "Error al crear PDF: $1"
+   },
+   "pdfFinalizing": {
+      "message": "Finalizando PDF… Los libros grandes pueden tardar varios minutos."
+   },
+   "pdfLibFailed": {
+      "message": "No se pudo cargar la biblioteca PDF"
+   },
+   "pdfLibMissing": {
+      "message": "Biblioteca PDF no cargada. Inténtalo de nuevo."
+   },
+   "pdfNoValid": {
+      "message": "No se procesaron imágenes válidas."
+   },
+   "pdfProcessing": {
+      "message": "Procesando página $1/$2"
+   },
+   "pdfReadyPages": {
+      "message": "Páginas listas: $1. Preparando PDF…"
+   },
+   "popupTitle": {
+      "message": "Archive.org Descargar Libros"
+   },
+   "portrait": {
+      "message": "Vertical"
+   },
+   "recoveredPages": {
+      "message": "Restauradas $1 páginas guardadas"
+   },
+   "refreshNote": {
+      "message": "Recomendado para una captura fiable. Desactiva para escanear sin recargar."
+   },
+   "refreshPage": {
+      "message": "Recargar página al iniciar el escaneo"
+   },
+   "removeDemo": {
+      "message": "QUITAR MARCA DE AGUA DEMO"
+   },
+   "requestTimeout": {
+      "message": "Se agotó el tiempo de solicitud"
+   },
+   "saveEpub": {
+      "message": "Guardar como EPUB"
+   },
+   "savePdf": {
+      "message": "Guardar como PDF"
+   },
+   "scaleFit": {
+      "message": "Ajustar a la página"
+   },
+   "scaleMode": {
+      "message": "Modo de escala"
+   },
+   "scanMode": {
+      "message": "Modo de escaneo"
+   },
+   "scanPages": {
+      "message": "Escanear páginas"
+   },
+   "scanWord": {
+      "message": "Escanear"
+   },
+   "singleActivated": {
+      "message": "Vista de una página activada"
+   },
+   "slow": {
+      "message": "Lento"
+   },
+   "speedLabel": {
+      "message": "Velocidad (pausa entre páginas)"
+   },
+   "stopFast": {
+      "message": "Detener escaneo rápido"
+   },
+   "stopScan": {
+      "message": "Detener escaneo"
+   },
+   "subtitle": {
+      "message": "Captura rápida o manual • PDF y EPUB"
+   },
+   "unlockInfo": {
+      "message": "Activa la versión completa para quitar la marca de agua de las páginas PDF:"
+   }
+}

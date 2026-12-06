@@ -1,0 +1,266 @@
+{
+   "activatePro": {
+      "message": "AKTYWUJ WERSJĘ PRO"
+   },
+   "activatingSingle": {
+      "message": "Włączanie widoku jednej strony…"
+   },
+   "active": {
+      "message": "AKTYWNE"
+   },
+   "autoPageNote": {
+      "message": "Tworzy strony PDF o proporcjach zeskanowanych obrazów."
+   },
+   "autoPageSize": {
+      "message": "Automatyczny rozmiar strony (bez A4)"
+   },
+   "borrowNeeded": {
+      "message": "Ta książka wymaga wypożyczenia. Kliknij \"Borrow\" w Archive.org i ponów szybki skan."
+   },
+   "buyCode": {
+      "message": "KUP KOD ODBLOKOWUJĄCY"
+   },
+   "chooseMode": {
+      "message": "Wybierz tryb skanowania"
+   },
+   "clear": {
+      "message": "Wyczyść"
+   },
+   "clearConfirm": {
+      "message": "Czy na pewno usunąć wszystkie $1 zeskanowanych stron?"
+   },
+   "clearNone": {
+      "message": "Brak obrazów do usunięcia."
+   },
+   "cleared": {
+      "message": "Wszystkie strony usunięte"
+   },
+   "enterCode": {
+      "message": "Wpisz kod odblokowujący"
+   },
+   "epubCreating": {
+      "message": "Tworzenie EPUB… $1%"
+   },
+   "epubError": {
+      "message": "Nie udało się utworzyć EPUB: $1"
+   },
+   "epubLibMissing": {
+      "message": "Biblioteka EPUB niedostępna."
+   },
+   "epubNoValid": {
+      "message": "Brak prawidłowych obrazów do EPUB."
+   },
+   "epubNone": {
+      "message": "Brak obrazów do zapisania. Najpierw skanuj."
+   },
+   "epubPreparing": {
+      "message": "Przygotowanie EPUB: $1/$2"
+   },
+   "epubReady": {
+      "message": "EPUB gotowy ($1 stron)"
+   },
+   "extDescription": {
+      "message": "Pobieraj książki z Archive.org jako PDF lub EPUB: skan szybki i ręczny."
+   },
+   "extName": {
+      "message": "Archive.org Książki do PDF - Pobieranie"
+   },
+   "fast": {
+      "message": "Szybko"
+   },
+   "fastCompleted": {
+      "message": "Ukończono: $1/$2 stron"
+   },
+   "fastDownloaded": {
+      "message": "Pobrano $1/$2 stron"
+   },
+   "fastDownloading": {
+      "message": "Pobieranie $1/$2 stron…"
+   },
+   "fastError": {
+      "message": "Błąd szybkiego skanu: $1"
+   },
+   "fastFailed": {
+      "message": "Nieudane: $1"
+   },
+   "fastMode": {
+      "message": "Tryb szybki"
+   },
+   "fastNoDownloaded": {
+      "message": "Nie pobrano obrazów: $1. Spróbuj skanu ręcznego."
+   },
+   "fastNote": {
+      "message": "Pobiera obrazy bez przewracania stron. Pozostaw okno otwarte do końca. Tylko dostępne obrazy."
+   },
+   "fastOpenBook": {
+      "message": "Przed szybkim skanem otwórz stronę książki Archive.org."
+   },
+   "fastReading": {
+      "message": "Odczyt listy stron BookReader…"
+   },
+   "fastReady": {
+      "message": "Gotowe do szybkiego skanu"
+   },
+   "fastScan": {
+      "message": "Szybko skanuj strony"
+   },
+   "fastStopped": {
+      "message": "Zatrzymano. Przetworzono $1/$2 stron"
+   },
+   "fastUnavailable": {
+      "message": "Niedostępne: $1"
+   },
+   "fillPage": {
+      "message": "Wypełnij całą stronę"
+   },
+   "highQuality": {
+      "message": "Wysoka jakość (wolniej)"
+   },
+   "highQualityNote": {
+      "message": "Widok pojedynczej strony dla lepszej jakości"
+   },
+   "landscape": {
+      "message": "Poziomo"
+   },
+   "languageAuto": {
+      "message": "Automatycznie (język przeglądarki)"
+   },
+   "languageLabel": {
+      "message": "Język"
+   },
+   "licenseInvalid": {
+      "message": "Nieprawidłowy kod licencji. Spróbuj ponownie."
+   },
+   "licenseOk": {
+      "message": "Licencja aktywowana! Kolejne pliki PDF będą bez znaku wodnego."
+   },
+   "manualBusy": {
+      "message": "Zatrzymaj szybki skan przed ręcznym."
+   },
+   "manualMode": {
+      "message": "Tryb ręczny"
+   },
+   "manualNote": {
+      "message": "Aby uzyskać najlepszą jakość, otwórz przeglądarkę na pełnym ekranie i naciśnij"
+   },
+   "manualScanStatus": {
+      "message": "Skanowanie…"
+   },
+   "manualScanning": {
+      "message": "Skanowanie strony $1…"
+   },
+   "modeHint": {
+      "message": "Wybierz tryb, a następnie uruchom skanowanie przyciskiem poniżej."
+   },
+   "noBookReaderResponse": {
+      "message": "Brak odpowiedzi BookReader"
+   },
+   "noImagesPdf": {
+      "message": "Brak obrazów do zapisania. Najpierw skanuj."
+   },
+   "noPages": {
+      "message": "Nie znaleziono stron"
+   },
+   "notAccessible": {
+      "message": "niedostępne"
+   },
+   "orientation": {
+      "message": "Orientacja PDF (A4):"
+   },
+   "pageTitle": {
+      "message": "Archive.org Książki do PDF"
+   },
+   "pdfCreating": {
+      "message": "Tworzenie PDF…"
+   },
+   "pdfDownloading": {
+      "message": "PDF gotowy — rozpoczynanie pobierania…"
+   },
+   "pdfEmpty": {
+      "message": "Wygenerowany PDF jest pusty."
+   },
+   "pdfError": {
+      "message": "Nie udało się utworzyć PDF: $1"
+   },
+   "pdfFinalizing": {
+      "message": "Kończenie PDF… Duże książki mogą wymagać kilku minut."
+   },
+   "pdfLibFailed": {
+      "message": "Nie udało się załadować biblioteki PDF"
+   },
+   "pdfLibMissing": {
+      "message": "Biblioteka PDF nie została załadowana. Spróbuj ponownie."
+   },
+   "pdfNoValid": {
+      "message": "Nie przetworzono poprawnych obrazów."
+   },
+   "pdfProcessing": {
+      "message": "Przetwarzanie strony $1/$2"
+   },
+   "pdfReadyPages": {
+      "message": "Strony gotowe: $1. Przygotowanie PDF…"
+   },
+   "popupTitle": {
+      "message": "Archive.org Pobieranie książek"
+   },
+   "portrait": {
+      "message": "Pionowo"
+   },
+   "recoveredPages": {
+      "message": "Przywrócono $1 zapisanych stron"
+   },
+   "refreshNote": {
+      "message": "Zalecane dla niezawodności. Wyłącz, aby skanować bez odświeżania strony."
+   },
+   "refreshPage": {
+      "message": "Odśwież stronę przed skanowaniem"
+   },
+   "removeDemo": {
+      "message": "USUŃ ZNAK WODNY DEMO"
+   },
+   "requestTimeout": {
+      "message": "Przekroczono czas żądania"
+   },
+   "saveEpub": {
+      "message": "Zapisz jako EPUB"
+   },
+   "savePdf": {
+      "message": "Zapisz jako PDF"
+   },
+   "scaleFit": {
+      "message": "Dopasuj do strony"
+   },
+   "scaleMode": {
+      "message": "Tryb skalowania"
+   },
+   "scanMode": {
+      "message": "Tryb skanowania"
+   },
+   "scanPages": {
+      "message": "Skanuj strony"
+   },
+   "scanWord": {
+      "message": "Skanuj"
+   },
+   "singleActivated": {
+      "message": "Włączono widok jednej strony"
+   },
+   "slow": {
+      "message": "Wolno"
+   },
+   "speedLabel": {
+      "message": "Szybkość skanowania (przerwa między stronami)"
+   },
+   "stopFast": {
+      "message": "Zatrzymaj szybki skan"
+   },
+   "stopScan": {
+      "message": "Zatrzymaj skanowanie"
+   },
+   "subtitle": {
+      "message": "Szybkie lub ręczne skanowanie • PDF i EPUB"
+   },
+   "unlockInfo": {
+      "message": "Aktywuj pełną wersję, aby usunąć znak wodny ze wszystkich stron PDF:"
+   }
+}

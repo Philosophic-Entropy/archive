@@ -1,0 +1,266 @@
+{
+   "activatePro": {
+      "message": "ATTIVA VERSIONE PRO"
+   },
+   "activatingSingle": {
+      "message": "Attivazione vista pagina singola…"
+   },
+   "active": {
+      "message": "ATTIVA"
+   },
+   "autoPageNote": {
+      "message": "Crea pagine PDF con le proporzioni originali delle immagini."
+   },
+   "autoPageSize": {
+      "message": "Dimensione pagina automatica (non forza A4)"
+   },
+   "borrowNeeded": {
+      "message": "Questo libro richiede un prestito. Premi \"Borrow\" su Archive.org e poi riprova Fast Scan."
+   },
+   "buyCode": {
+      "message": "ACQUISTA IL CODICE DI SBLOCCO"
+   },
+   "chooseMode": {
+      "message": "Scegli modalità di scansione"
+   },
+   "clear": {
+      "message": "Cancella"
+   },
+   "clearConfirm": {
+      "message": "Vuoi cancellare tutte le $1 pagine acquisite?"
+   },
+   "clearNone": {
+      "message": "Nessuna immagine da cancellare."
+   },
+   "cleared": {
+      "message": "Tutte le pagine cancellate"
+   },
+   "enterCode": {
+      "message": "Inserisci il codice di sblocco"
+   },
+   "epubCreating": {
+      "message": "Creazione EPUB… $1%"
+   },
+   "epubError": {
+      "message": "Errore creazione EPUB: $1"
+   },
+   "epubLibMissing": {
+      "message": "Libreria EPUB non disponibile."
+   },
+   "epubNoValid": {
+      "message": "Nessuna immagine valida da aggiungere a EPUB."
+   },
+   "epubNone": {
+      "message": "Nessuna immagine da salvare. Scansiona prima le pagine."
+   },
+   "epubPreparing": {
+      "message": "Preparazione EPUB: $1/$2"
+   },
+   "epubReady": {
+      "message": "EPUB pronto ($1 pagine)"
+   },
+   "extDescription": {
+      "message": "Scarica libri da Archive.org in PDF o EPUB con scansione veloce e manuale."
+   },
+   "extName": {
+      "message": "Archive.org Libri in PDF - Download"
+   },
+   "fast": {
+      "message": "Veloce"
+   },
+   "fastCompleted": {
+      "message": "Completato: $1/$2 pagine"
+   },
+   "fastDownloaded": {
+      "message": "Scaricate $1/$2 pagine"
+   },
+   "fastDownloading": {
+      "message": "Download di $1/$2 pagine…"
+   },
+   "fastError": {
+      "message": "Errore Fast Scan: $1"
+   },
+   "fastFailed": {
+      "message": "Fallite: $1"
+   },
+   "fastMode": {
+      "message": "Modalità veloce"
+   },
+   "fastNoDownloaded": {
+      "message": "Nessuna immagine scaricata: $1. Prova Manual Scan."
+   },
+   "fastNote": {
+      "message": "Acquisisce le immagini senza sfogliare. Tieni aperto il popup fino al termine. Funziona con immagini accessibili su Archive.org."
+   },
+   "fastOpenBook": {
+      "message": "Apri la pagina di un libro Archive.org prima di Fast Scan."
+   },
+   "fastReading": {
+      "message": "Lettura elenco pagine BookReader…"
+   },
+   "fastReady": {
+      "message": "Pronto per Fast Scan"
+   },
+   "fastScan": {
+      "message": "Fast Scan pagine"
+   },
+   "fastStopped": {
+      "message": "Interrotto. Elaborate $1/$2 pagine"
+   },
+   "fastUnavailable": {
+      "message": "Non disponibili: $1"
+   },
+   "fillPage": {
+      "message": "Riempi tutta la pagina"
+   },
+   "highQuality": {
+      "message": "Alta qualità (più lenta)"
+   },
+   "highQualityNote": {
+      "message": "Usa la vista a pagina singola per una qualità migliore"
+   },
+   "landscape": {
+      "message": "Orizzontale"
+   },
+   "languageAuto": {
+      "message": "Automatica (lingua del browser)"
+   },
+   "languageLabel": {
+      "message": "Lingua"
+   },
+   "licenseInvalid": {
+      "message": "Codice licenza non valido. Riprova."
+   },
+   "licenseOk": {
+      "message": "Licenza attivata! Le prossime esportazioni PDF non avranno la filigrana."
+   },
+   "manualBusy": {
+      "message": "Ferma Fast Scan prima di avviare Manual Scan."
+   },
+   "manualMode": {
+      "message": "Modalità manuale"
+   },
+   "manualNote": {
+      "message": "Per una qualità migliore, apri il browser a schermo intero, poi premi"
+   },
+   "manualScanStatus": {
+      "message": "Scansione…"
+   },
+   "manualScanning": {
+      "message": "Scansione pagina $1…"
+   },
+   "modeHint": {
+      "message": "Seleziona una modalità, poi premi il pulsante di scansione qui sotto."
+   },
+   "noBookReaderResponse": {
+      "message": "Nessuna risposta dal BookReader"
+   },
+   "noImagesPdf": {
+      "message": "Nessuna immagine da salvare. Avvia prima la scansione."
+   },
+   "noPages": {
+      "message": "Nessuna pagina trovata"
+   },
+   "notAccessible": {
+      "message": "non accessibile"
+   },
+   "orientation": {
+      "message": "Orientamento PDF (formato A4):"
+   },
+   "pageTitle": {
+      "message": "Archive.org Libri in PDF"
+   },
+   "pdfCreating": {
+      "message": "Creazione PDF..."
+   },
+   "pdfDownloading": {
+      "message": "PDF pronto — avvio download…"
+   },
+   "pdfEmpty": {
+      "message": "Il PDF generato è vuoto."
+   },
+   "pdfError": {
+      "message": "Errore creazione PDF: $1"
+   },
+   "pdfFinalizing": {
+      "message": "Finalizzazione PDF… I libri grandi possono richiedere alcuni minuti."
+   },
+   "pdfLibFailed": {
+      "message": "Impossibile caricare la libreria PDF"
+   },
+   "pdfLibMissing": {
+      "message": "Libreria PDF non caricata. Riprova."
+   },
+   "pdfNoValid": {
+      "message": "Nessuna immagine valida elaborata."
+   },
+   "pdfProcessing": {
+      "message": "Elaborazione pagina $1/$2"
+   },
+   "pdfReadyPages": {
+      "message": "Pagine pronte: $1. Preparazione PDF…"
+   },
+   "popupTitle": {
+      "message": "Archive.org Scarica Libri"
+   },
+   "portrait": {
+      "message": "Verticale"
+   },
+   "recoveredPages": {
+      "message": "Ripristinate $1 pagine salvate"
+   },
+   "refreshNote": {
+      "message": "Consigliato per risultati affidabili. Disattiva per scansionare senza ricaricare la pagina."
+   },
+   "refreshPage": {
+      "message": "Ricarica la pagina all’avvio della scansione"
+   },
+   "removeDemo": {
+      "message": "RIMUOVI FILIGRANA DEMO"
+   },
+   "requestTimeout": {
+      "message": "Tempo richiesta scaduto"
+   },
+   "saveEpub": {
+      "message": "Salva come EPUB"
+   },
+   "savePdf": {
+      "message": "Salva come PDF"
+   },
+   "scaleFit": {
+      "message": "Adatta alla pagina"
+   },
+   "scaleMode": {
+      "message": "Modalità adattamento"
+   },
+   "scanMode": {
+      "message": "Modalità scansione"
+   },
+   "scanPages": {
+      "message": "Scansiona pagine"
+   },
+   "scanWord": {
+      "message": "Scan"
+   },
+   "singleActivated": {
+      "message": "Vista pagina singola attivata"
+   },
+   "slow": {
+      "message": "Lento"
+   },
+   "speedLabel": {
+      "message": "Velocità scansione (pausa tra pagine)"
+   },
+   "stopFast": {
+      "message": "Ferma Fast Scan"
+   },
+   "stopScan": {
+      "message": "Ferma scansione"
+   },
+   "subtitle": {
+      "message": "Acquisizione rapida o manuale • PDF e EPUB"
+   },
+   "unlockInfo": {
+      "message": "Attiva la versione completa per eliminare la filigrana da tutte le pagine PDF:"
+   }
+}

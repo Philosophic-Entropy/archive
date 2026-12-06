@@ -1,0 +1,701 @@
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title data-i18n="pageTitle">Archive.org Book to PDF Downloader</title>
+  <style>
+    :root {
+      --primary-color: #666;
+      --secondary-color: #555;
+      --danger-color: #c62828;
+      --accent-color: #888;
+      --bg-dark: #1a1a1a;
+      --bg-medium: #2a2a2a;
+      --text-light: #e0e0e0;
+      --text-dark: #999;
+      --border-color: #444;
+      --shadow: 0 2px 8px rgba(0,0,0,0.5);
+      --success-color: #00ff00;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', sans-serif;
+      width: 420px;
+      margin: 0;
+      padding: 20px;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+    }
+    
+    .header {
+      position: relative;
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .header h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-light);
+    }
+    
+    .header p {
+      margin: 5px 0 0;
+      font-size: 12px;
+      color: var(--text-dark);
+    }
+    
+    .status-indicator {
+      position: absolute;
+      top: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--text-dark);
+    }
+    
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      background-color: var(--success-color);
+      border-radius: 50%;
+      animation: pulse 2s ease-in-out infinite;
+      box-shadow: 0 0 8px var(--success-color);
+    }
+    
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    
+
+    .instruction-note {
+      margin: -8px 0 15px;
+      padding: 10px 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--accent-color);
+      border-radius: 6px;
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--text-light);
+    }
+
+    .option-help {
+      display: block;
+      margin-top: 3px;
+      font-size: 11px;
+      color: var(--text-dark);
+      font-style: italic;
+    }
+
+    .options-section {
+      margin-bottom: 15px;
+      padding: 10px;
+      background-color: var(--bg-medium);
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .checkbox-container {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      user-select: none;
+    }
+    
+    .checkbox-container input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+      accent-color: var(--primary-color);
+    }
+    
+    .checkbox-container label {
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--text-light);
+    }
+    
+    .checkbox-container small {
+      font-size: 11px;
+      color: var(--text-dark);
+      font-style: italic;
+    }
+    
+    .radio-container {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      color: var(--text-light);
+    }
+    
+    .radio-container input[type="radio"] {
+      width: 14px;
+      height: 14px;
+      cursor: pointer;
+      accent-color: var(--primary-color);
+    }
+    
+/* base */
+input[type="range"]{
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Chrome / Edge / Safari */
+input[type="range"]::-webkit-slider-runnable-track{
+  background: #cfcfcf;          /* ← grigio chiaro */
+  height: 8px;
+  border-radius: 4px;
+  border: 1px solid #8a8a8a;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,.25);
+}
+input[type="range"]::-webkit-slider-thumb{
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #333;
+  margin-top: -6px; /* centra il thumb rispetto al track alto 8px */
+  box-shadow: 0 1px 4px rgba(0,0,0,.6);
+}
+
+/* Firefox */
+input[type="range"]::-moz-range-track{
+  background: #cfcfcf;          /* ← grigio chiaro */
+  height: 8px;
+  border-radius: 4px;
+  border: 1px solid #8a8a8a;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,.25);
+}
+input[type="range"]::-moz-range-thumb{
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #333;
+  box-shadow: 0 1px 4px rgba(0,0,0,.6);
+}
+    
+    input[type="range"]::-webkit-slider-track {
+      background: linear-gradient(to right, #4CAF50, #FFC107, #F44336);
+      border: 2px solid #555;
+      height: 8px;
+      border-radius: 4px;
+      box-shadow: inset 0 1px 3px rgba(0,0,0,0.3);
+    }
+    
+
+    
+    input[type="range"]::-webkit-slider-thumb:hover {
+      background-color: #4CAF50;
+      border-color: #ffffff;
+      transform: scale(1.1);
+    }
+    
+
+    
+    input[type="range"]::-moz-range-thumb:hover {
+      background-color: #4CAF50;
+      border-color: #ffffff;
+    }
+    
+    .button-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+    
+    button {
+      flex: 1;
+      padding: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      background-color: var(--bg-medium);
+      color: var(--text-light);
+      border: 1px solid var(--border-color);
+    }
+    
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 3px 12px rgba(0,0,0,0.6);
+      background-color: var(--primary-color);
+    }
+    
+    button:active {
+      transform: translateY(0);
+    }
+    
+    #scan {
+      background-color: var(--primary-color);
+      border-color: var(--primary-color);
+    }
+    
+    #scan:hover {
+      background-color: #777;
+    }
+    
+    #stop {
+      background-color: var(--danger-color);
+      border-color: var(--danger-color);
+    }
+    
+    #stop:hover {
+      background-color: #d32f2f;
+    }
+    
+    #save {
+      background-color: var(--secondary-color);
+      border-color: var(--secondary-color);
+    }
+    
+    #save:hover {
+      background-color: #666;
+    }
+    
+    #clear {
+      background-color: var(--danger-color);
+      border-color: var(--danger-color);
+      padding: 10px 15px;
+    }
+    
+    #clear:hover {
+      background-color: #b71c1c;
+    }
+    
+    .save-section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 15px;
+    }
+    
+    .orientation-controls {
+      display: flex;
+     flex-direction: row;   
+      align-items: stretch;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      background-color: var(--bg-medium);
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+    }
+    
+    .orientation-label {
+      font-size: 12px;
+      color: var(--text-dark);
+      margin-right: 5px;
+    }
+    
+    .buttons-row {
+      display: flex;
+      gap: 10px;
+    }
+    
+    .buttons-row button {
+      flex: 1;
+    }
+    
+    #clear {
+      flex: 0 0 auto;
+      min-width: 100px;
+    }
+    
+    #preview {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+      gap: 8px;
+      max-height: 320px;
+      overflow-y: auto;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 10px;
+      background-color: var(--bg-medium);
+      margin-bottom: 15px;
+    }
+    
+    #preview img {
+      width: 100%;
+      height: auto;
+      border: 2px solid var(--border-color);
+      border-radius: 4px;
+      box-sizing: border-box;
+      background: var(--bg-dark);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    
+    #preview img:hover {
+      transform: scale(1.02);
+      border-color: var(--primary-color);
+    }
+    
+    .status-message {
+      font-size: 13px;
+      text-align: center;
+      color: var(--text-dark);
+      margin: 10px 0;
+      font-style: italic;
+    }
+    
+    /* Scrollbar styling */
+    #preview::-webkit-scrollbar {
+      width: 8px;
+    }
+    
+    #preview::-webkit-scrollbar-track {
+      background: var(--bg-dark);
+      border-radius: 10px;
+    }
+    
+    #preview::-webkit-scrollbar-thumb {
+      background: var(--border-color);
+      border-radius: 10px;
+    }
+    
+    #preview::-webkit-scrollbar-thumb:hover {
+      background: var(--primary-color);
+    }
+    
+    #licenseSection {
+      transition: all 0.3s ease;
+      margin-top: 20px;
+      padding: 15px;
+      background: var(--bg-medium);
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+    }
+    
+    #licenseSection h3 {
+      margin-top: 0;
+      color: var(--text-light);
+      font-size: 14px;
+    }
+    
+    #licenseSection p {
+      font-size: 12px;
+      color: var(--text-dark);
+      margin: 8px 0;
+    }
+    
+    #licenseKey {
+      width: 100%;
+      padding: 8px;
+      margin: 8px 0;
+      background-color: var(--bg-dark);
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      color: var(--text-light);
+      box-sizing: border-box;
+    }
+    
+    #licenseKey::placeholder {
+      color: var(--text-dark);
+    }
+    
+    #activateLicense {
+      width: 100%;
+      padding: 10px;
+      background: var(--secondary-color);
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+    
+    #activateLicense:hover {
+      background: var(--primary-color);
+    }
+    
+    #activateLicense:active {
+      transform: scale(0.98);
+    }
+    
+    #licenseSection a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+    
+    #licenseSection a:hover {
+      color: var(--text-light);
+      text-decoration: underline;
+    }
+    
+    #status {
+      font-size: 12px;
+      color: var(--text-dark);
+      margin-bottom: 6px;
+      min-height: 16px;
+      text-align: center;
+    }
+
+
+    /* Version 4.6: selection of independent scan methods */
+    [hidden] { display: none !important; }
+    /* Modes are navigation tabs, not action buttons. */
+    .scan-mode-caption {
+      margin: 15px 0 7px; color: #aeb1b5; font-size: 10px;
+      letter-spacing: 1.3px; text-transform: uppercase; font-weight: 700;
+    }
+    .scan-tabs {
+      display: flex; gap: 0; margin: 0 0 7px;
+      border-bottom: 1px solid #515151;
+    }
+    .scan-tabs .scan-tab {
+      flex: 1; padding: 11px 6px 12px; margin: 0 0 -1px;
+      background: transparent; color: #969696;
+      border: 0; border-bottom: 3px solid transparent;
+      border-radius: 0; box-shadow: none; text-transform: none;
+      font-size: 13px; font-weight: 500;
+      transition: color .15s ease, border-color .15s ease;
+      transform: none;
+    }
+    .scan-tabs .scan-tab:hover {
+      background: transparent; color: #e5e5e5; box-shadow: none;
+      transform: none;
+    }
+    .scan-tabs .scan-tab.active,
+    .scan-tabs .scan-tab[aria-selected="true"] {
+      background: transparent; color: #f5f5f5;
+      border-bottom-color: #a9c5ac; font-weight: 700;
+    }
+    .scan-tabs .scan-tab:focus-visible {
+      outline: 2px solid #a9c5ac; outline-offset: -3px;
+    }
+    .scan-mode-hint {
+      margin: 6px 0 15px; color: #999; font-size: 11px;
+      line-height: 1.4;
+    }
+    .fast-note { color: #bababa; font-size: 12px; line-height: 1.5; margin: 4px 0 12px; }
+    #fastScan { background: #626262; border-color: #9f9f9f; color: #fff; }
+    #fastStop { background: #842d2d; border-color: #a23f3f; color: #fff; }
+    #fastStop:disabled { opacity: .42; cursor: not-allowed; }
+    .fast-progress { font-size: 12px; color: #ddd; margin: 0 0 8px; min-height: 15px; }
+    .fast-progress-track { height: 6px; border-radius: 9px; overflow:hidden; background: #393939; margin-bottom: 16px; }
+    #fastProgressBar { height: 100%; width: 0; background: #a8c6a4; transition: width .2s ease; }
+    #saveEpub { background: #49664c; border-color: #668f6c; color: #fff; }
+    #saveEpub:hover { background: #5b805f; }
+    .buttons-row { flex-wrap: wrap; }
+    .buttons-row button { min-width: 105px; }
+    .buttons-row #clear { min-width: 78px; }
+
+  
+    /* Second PDF progress bar: indeterminate while jsPDF serializes the document. */
+    @keyframes pdfFinalizeSlide {
+      0% { transform: translateX(-110%); }
+      100% { transform: translateX(385%); }
+    }
+    #pdfFinalizeBar.pdf-finalize-busy {
+      height: 100%;
+      width: 28%;
+      border-radius: 4px;
+      background: #8cb39a;
+      animation: pdfFinalizeSlide 1.5s ease-in-out infinite;
+    }
+
+
+    .language-setting {
+      margin-top: 16px;
+      padding: 12px 0 2px;
+      border-top: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--text-light);
+      font-size: 12px;
+    }
+    .language-setting label { flex: 0 0 auto; }
+    .language-setting select {
+      flex: 1 1 auto;
+      max-width: 235px;
+      min-width: 0;
+      background: var(--bg-medium);
+      color: var(--text-light);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 8px 10px;
+      font: inherit;
+      cursor: pointer;
+    }
+    .language-setting select:focus-visible { outline: 2px solid #8cb39a; outline-offset: 2px; }
+
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="status-indicator">
+      <span class="status-dot"></span>
+      <span data-i18n="active">ACTIVE</span>
+    </div>
+    <h2 data-i18n="popupTitle">Archive.org Book Downloader</h2>
+    <p data-i18n="subtitle">Fast capture or manual scan • PDF &amp; EPUB</p>
+  </div>
+
+  <div class="scan-mode-caption" data-i18n="chooseMode">Choose scan mode</div>
+  <div class="scan-tabs" role="tablist" aria-label="Scan mode" data-i18n-aria-label="scanMode">
+    <button type="button" id="fastTab" class="scan-tab active" role="tab" aria-selected="true" aria-controls="fastPanel" data-i18n="fastMode">Fast mode</button>
+    <button type="button" id="manualTab" class="scan-tab" role="tab" aria-selected="false" aria-controls="manualPanel" data-i18n="manualMode">Manual mode</button>
+  </div>
+  <p class="scan-mode-hint" data-i18n="modeHint">Select a mode, then use the Scan Pages button below to start.</p>
+
+  <section id="fastPanel" role="tabpanel" aria-labelledby="fastTab">
+    <p class="fast-note" data-i18n="fastNote">Download page images directly, without turning pages. Keep this popup open until the scan finishes. Works with images you can access on Archive.org.</p>
+    <div class="button-group">
+      <button type="button" id="fastScan" data-i18n="fastScan">Fast Scan Pages</button>
+      <button type="button" id="fastStop" disabled data-i18n="stopFast">Stop Fast Scan</button>
+    </div>
+    <div id="fastProgress" class="fast-progress" aria-live="polite" data-i18n="fastReady">Ready for fast scan</div>
+    <div class="fast-progress-track"><div id="fastProgressBar"></div></div>
+  </section>
+
+  <section id="manualPanel" role="tabpanel" aria-labelledby="manualTab" hidden>
+  <div class="instruction-note">
+    <span data-i18n="manualNote">For best quality, open the browser window in full screen, then press</span> <strong data-i18n="scanWord">Scan</strong>.
+  </div>
+  
+  <div class="options-section">
+    <div class="checkbox-container">
+      <input type="checkbox" id="highQuality">
+      <label for="highQuality">
+        <span data-i18n="highQuality">High quality (but slower)</span>
+        <br>
+        <small data-i18n="highQualityNote">Uses single page view for better quality</small>
+      </label>
+    </div>
+  </div>
+  
+  <div class="button-group">
+    <button id="scan" data-i18n="scanPages">Scan Pages</button>
+    <button id="stop" data-i18n="stopScan">Stop Scan</button>
+  </div>
+  
+  <div class="options-section">
+    <div class="checkbox-container">
+      <input type="checkbox" id="refreshOnScan" checked>
+      <label for="refreshOnScan">
+        <span data-i18n="refreshPage">Refresh page when starting Scan</span>
+        <span class="option-help" data-i18n="refreshNote">Recommended for the most reliable capture. Disable it to scan without reloading the current page.</span>
+      </label>
+    </div>
+  </div>
+
+     <div class="orientation-controls speed-controls">
+      <label style="font-size: 12px; color: var(--text-light); display: block; margin-bottom: 8px; width: 100%;">
+        <span data-i18n="speedLabel">Scan Speed (delay between pages)</span>
+      </label>
+      <div style="display: flex; align-items: center; gap: 10px; width: 100%;">
+        <span style="font-size: 11px; color: var(--text-dark);" data-i18n="fast">Fast</span>
+        <input type="range" id="scanSpeed" min="500" max="3000" value="1500" step="100" 
+               style="flex: 1;">
+        <span style="font-size: 11px; color: var(--text-dark);" data-i18n="slow">Slow</span>
+      </div>
+      <div style="text-align: center; margin-top: 5px; width: 100%;">
+        <small id="speedValue" style="color: var(--text-light); font-weight: 500;">1500ms</small>
+      </div>
+    </div>
+  </section>
+
+  <div id="status" class="status" aria-live="polite"></div>
+  
+  <div id="preview"></div>
+  
+  <div class="save-section">
+  <div class="buttons-row">
+      <button id="save" data-i18n="savePdf">Save as PDF</button>
+      <button id="saveEpub" type="button" data-i18n="saveEpub">Save as EPUB</button>
+      <button id="clear" data-i18n="clear">Clear</button>
+    </div>
+    
+    <div class="orientation-controls">
+      <span class="orientation-label" data-i18n="orientation">PDF Orientation (A4 forcing):</span>
+      <label class="radio-container">
+        <input type="radio" name="orientation" value="portrait" checked>
+        <span data-i18n="portrait">Portrait</span>
+      </label>
+      <label class="radio-container">
+        <input type="radio" name="orientation" value="landscape">
+        <span data-i18n="landscape">Landscape</span>
+      </label>
+    </div>
+	    <div class="orientation-controls">
+   <span class="orientation-label" data-i18n="scaleMode">Scale mode</span>
+   <label class="radio-container"><input type="radio" name="scaleMode" value="cover" checked><span data-i18n="fillPage">Fill entire page</span></label>
+  <label class="radio-container"><input type="radio" name="scaleMode" value="contain"><span data-i18n="scaleFit">Scale to Fit</span></label>
+</div>
+
+    <div class="options-section" style="margin-top: 10px;">
+      <div class="checkbox-container">
+        <input type="checkbox" id="autoPageSize" checked>
+        <label for="autoPageSize">
+          <span data-i18n="autoPageSize">Auto page size (no forcing A4)</span>
+          <span class="option-help" data-i18n="autoPageNote">Creates PDF pages with the same proportions as each scanned image.</span>
+        </label>
+      </div>
+    </div>
+
+
+    
+  
+  </div>
+  
+  <script src="lib/jszip.min.js"></script>
+  <script src="popup.js" type="module"></script>
+  
+  <div id="licenseSection">
+    <h3 data-i18n="removeDemo">REMOVE DEMO WATERMARK</h3>
+    <p data-i18n="unlockInfo">Unlock full version to remove the demo watermark from all PDF pages:</p>
+    <input type="text" id="licenseKey" placeholder="Enter your unlock code" data-i18n-placeholder="enterCode">
+    <button id="activateLicense" data-i18n="activatePro">ACTIVATE PRO VERSION</button>
+    <p style="font-size: 12px; margin-top: 8px;">
+      <a href="https://onlinegratis.net/buy/archive-pdf.php" target="_blank" data-i18n="buyCode">PURCHASE YOUR UNLOCK CODE</a>
+    </p>
+  </div>
+  
+  
+
+	
+	
+
+  <!-- Popup-only language override: extension name in Chrome remains browser-localized. -->
+  <div class="language-setting">
+    <label for="languageSelect" id="languageSelectLabel" data-i18n="languageLabel">Language</label>
+    <select id="languageSelect" aria-labelledby="languageSelectLabel">
+      <option value="auto" data-i18n="languageAuto">Automatic (browser language)</option>
+      <option value="en">English</option>
+      <option value="it">Italiano</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="es">Español</option>
+      <option value="pt_BR">Português (Brasil)</option>
+      <option value="pt_PT">Português (Portugal)</option>
+      <option value="nl">Nederlands</option>
+      <option value="pl">Polski</option>
+    </select>
+  </div>
+
+</body>
+</html>

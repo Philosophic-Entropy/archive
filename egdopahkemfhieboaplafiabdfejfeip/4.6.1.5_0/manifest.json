@@ -1,0 +1,37 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icons/icon128.png",
+         "16": "icons/icon16.png",
+         "48": "icons/icon48.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_idle"
+   }, {
+      "js": [ "fast-capture.js" ],
+      "matches": [ "https://archive.org/details/*", "https://archive.org/embed/*" ],
+      "run_at": "document_idle"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "https://archive.org/*", "https://*.archive.org/*" ],
+   "icons": {
+      "128": "icons/icon128.png",
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoyiLIR1FX4ny9kfMQa/syMpb8WVTs632SrMJJ/YaVOaGDyRrPH2xq3LnCCx1Ap7AJiHi/VPzcntA807Vy0zevCzsMMmF40jLhbwwsm1hiRwIMhBFHP2TeKEe0oQ0WdRkH2Y4JJnn3UNnNRPd2rVNECo6Tfjn/L9KwKV5xAKZ3Cjhq2m0jlETQipCVQ8fDYRZVDJkOZReEVn0UVODEyTXkT0VTituX5cmKXd7V9Jjm0SOxnrHx3KLbqo8mYmp+4MEPVogMLJ7QMDzQYReBBzVVMynRRiSrzWdSdA1wR+3zzSicUWmoG84/eVUhDWlMTFrHos61etBoZQJMv6nCCQoJwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "permissions": [ "activeTab", "scripting", "storage", "unlimitedStorage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.6.1.5",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "lib/jspdf.umd.min.js" ]
+   } ]
+}
